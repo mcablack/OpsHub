@@ -1,0 +1,6 @@
+**/node_modules
+**/vendor
+apps/web/dist
+apps/api/storage/logs
+apps/api/.env
+.git
